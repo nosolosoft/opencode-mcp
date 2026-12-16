@@ -9,7 +9,7 @@ Este documento presenta el plan de investigación, análisis y mejoras para el M
 ## PARTE 1: Creación del Repositorio Git
 
 ### 1.1 Estado Actual
-- **Directorio**: `/home/manu/IA/opencode-mcp/`
+- **Directorio**: `/path/to/opencode-mcp/`
 - **Git Status**: No es un repositorio git (verificado)
 - **GitHub CLI**: Autenticado como `nosolosoft`
 
@@ -17,7 +17,7 @@ Este documento presenta el plan de investigación, análisis y mejoras para el M
 
 ```bash
 # 1. Inicializar repositorio git
-cd /home/manu/IA/opencode-mcp
+cd /path/to/opencode-mcp
 git init
 
 # 2. Crear .gitignore
