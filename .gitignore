@@ -87,3 +87,13 @@ dmypy.json
 
 # Ruff
 .ruff_cache/
+
+# Secrets / local state
+.env*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.pem
+*.key
+node_modules/
