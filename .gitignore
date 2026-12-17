@@ -97,3 +97,4 @@ dmypy.json
 *.pem
 *.key
 node_modules/
+CLAUDE.md
