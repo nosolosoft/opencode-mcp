@@ -136,7 +136,7 @@ The delegated server only listens on `127.0.0.1`.
 ## Development
 
 ```bash
-PYTHONPATH=. .venv/bin/pytest -q
+PYTHONPATH=. .venv/bin/pytest tests -q
 PYTHONPATH=. .venv/bin/python -m src.services.fast_mcp.opencode_server
 ```
 
